@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';style-src 'self' 'unsafe-inline';img-src 'self' data:;object-src 'none';base-uri 'none';form-action 'none'">
+<title>Ascend</title>
+<meta name="description" content="Habits, goals, tasks and journal in one planner that works offline.">
+<meta name="theme-color" content="#ff9c6e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ascend">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="scene" class="full">
+  <svg id="sky" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky1)"/><stop offset=".8" style="stop-color:var(--sky2)"/></linearGradient>
+      <linearGradient id="gSea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sea1)"/><stop offset="1" style="stop-color:var(--sea2)"/></linearGradient>
+    </defs>
+    <rect width="1200" height="340" fill="url(#gSky)"/>
+    <circle cx="500" cy="196" r="62" fill="var(--sun)" opacity=".28"/>
+    <circle cx="500" cy="196" r="38" fill="var(--sun)"/>
+    <path fill="var(--far)" d="M0 238C60 214 96 196 150 206S238 176 300 198 372 226 420 232L560 250 720 214C780 190 812 168 862 186S938 152 996 172 1104 196 1200 168V300H0Z"/>
+    <path fill="var(--mid)" d="M0 262C40 250 92 238 132 244S210 226 262 248L330 264H0Z"/>
+    <path fill="url(#gSea)" d="M0 262H1200V340H0Z"/>
+    <path fill="var(--mid)" d="M790 312C830 262 890 216 946 226S1010 198 1070 214 1150 232 1200 216V330H790Z"/>
+    <g fill="var(--sun)" opacity=".75"><rect x="462" y="267" width="76" height="3" rx="1.5"/><rect x="474" y="275" width="48" height="3" rx="1.5"/><rect x="452" y="284" width="66" height="3" rx="1.5"/><rect x="486" y="293" width="34" height="3" rx="1.5"/><rect x="300" y="280" width="46" height="2.5" rx="1.2" opacity=".5"/><rect x="196" y="292" width="70" height="2.5" rx="1.2" opacity=".5"/></g>
+    <path fill="var(--lit)" d="M396 312 462 276 496 262 540 222 566 208 604 168 626 154 660 120 688 150 706 158 742 198 774 212 822 258 860 272 940 312V330H420Z"/>
+    <path fill="var(--shade)" d="M660 120 688 150 706 158 742 198 774 212 822 258 860 272 940 312V330H700V312L716 282 688 262 704 232 676 208 686 180 664 158Z"/>
+    <path fill="var(--cap)" d="M660 120 626 154 640 152 648 162 660 150 664 158 676 152 688 150Z"/>
+    <path fill="var(--shade)" opacity=".45" d="M566 208 540 222 496 262 530 250 552 232ZM604 168 584 190 600 186ZM600 262 560 290 620 284Z"/>
+    <path id="trail" fill="none" stroke="var(--trail)" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7" opacity=".85" d="M446 304C506 292 580 296 640 280S742 258 690 240 566 226 604 206 716 192 690 174 634 164 648 148L659 126"/>
+    <path id="trailDone" fill="none" stroke="var(--trail)" stroke-width="4" stroke-linecap="round" d="M446 304C506 292 580 296 640 280S742 258 690 240 566 226 604 206 716 192 690 174 634 164 648 148L659 126"/>
+    <g id="flag"><path d="M666 122V94" stroke="var(--trail)" stroke-width="2.5" stroke-linecap="round"/><path d="M667 94 688 100 667 108Z" fill="var(--accent)"/></g>
+    <path fill="var(--near)" d="M0 322C120 306 220 312 330 318S520 296 640 310 900 318 980 304 1120 300 1200 308V341H0Z"/>
+    <g fill="var(--near)"><path d="M742 312 752 284 762 312ZM758 312 770 276 782 312ZM430 314 438 292 446 314Z"/><path d="M1010 304 1022 268 1034 304ZM1030 304 1040 278 1050 304ZM180 314 190 286 200 314Z"/></g>
+    <g id="climber"><ellipse cx="0" cy="1" rx="8" ry="2.5" fill="#000" opacity=".25"/><path d="M-3-1-1-9M4-1 1-9" stroke="var(--boot)" stroke-width="3.4" stroke-linecap="round"/><rect x="-5" y="-20" width="10" height="13" rx="4.5" fill="var(--coat)"/><rect x="-9" y="-19" width="6" height="10" rx="2.5" fill="var(--boot)"/><circle cx="1" cy="-24" r="4.6" fill="#f0c29a"/><path d="M-4-25a5 5 0 0 1 10 0Z" fill="var(--boot)"/></g>
+  </svg>
+  <div class="head"><h1 id="title">Ascend</h1><p id="sub"></p></div>
+</header>
+<main id="view"></main>
+<nav id="tabs" aria-label="Sections" hidden></nav>
+<dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
