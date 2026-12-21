@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self';style-src 'self' 'unsafe-inline';img-src 'self' data:;object-src 'none';base-uri 'none';form-action 'none'">
 <title>Ascend</title>
-<meta name="description" content="Habits, goals, tasks and journal in one planner that works offline.">
+<meta name="description" content="Habits, goals, tasks, focus timer, prayer times and journal in one planner that works offline.">
 <meta name="theme-color" content="#ff9c6e">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -46,8 +46,10 @@
 </header>
 <main id="view"></main>
 <nav id="tabs" aria-label="Sections" hidden></nav>
+<button id="pill" data-a="timer" hidden></button>
 <dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
 <div id="toast" role="status" hidden></div>
+<script src="horizons.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

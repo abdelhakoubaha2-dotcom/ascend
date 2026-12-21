@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Ascend",
   "short_name": "Ascend",
-  "description": "Habits, goals, tasks and journal in one planner that works offline.",
+  "description": "Habits, goals, tasks, focus timer, prayer times and journal in one planner that works offline.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -30,6 +30,20 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Start a focus session",
+      "short_name": "Focus",
+      "url": "./?do=focus",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Write in my journal",
+      "short_name": "Journal",
+      "url": "./#journal",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ]
 }
